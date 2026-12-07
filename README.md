@@ -4,7 +4,7 @@ BCA Undergraduate | Aspiring Artificial Intelligence &Data Science
 
 I'm a Computer Applications student passionate about programming, Artificial Intelligence, Data Science, and emerging technologies.
 
-I enjoy learning new concepts, exploring technology, and building projects that help me grow as a developer.
+I enjoy learning new concepts, exploring technology, and building projects that help me grow as a professional.
 
 ---
 

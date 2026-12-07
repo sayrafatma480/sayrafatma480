@@ -1,6 +1,6 @@
 Hi, I'm Sayra Fatma 
 
-BCA Undergraduate | Aspiring Artificial Intelligence &Data Science 
+BCA Undergraduate | Aspiring Artificial Intelligence & Data Science 
 
 I'm a Computer Applications student passionate about programming, Artificial Intelligence, Data Science, and emerging technologies.
 

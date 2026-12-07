@@ -1,16 +1,60 @@
-## Hi there 👋
+Hi, I'm Sayra Fatma 
 
-<!--
-**sayrafatma480/sayrafatma480** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA Undergraduate | Aspiring Artificial Intelligence &Data Science 
 
-Here are some ideas to get you started:
+I'm a Computer Applications student passionate about programming, Artificial Intelligence, Data Science, and emerging technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new concepts, exploring technology, and building projects that help me grow as a developer.
+
+---
+
+👩‍💻 About Me
+
+- 🎓 Pursuing Bachelor of Computer Applications (BCA).
+- 🐍 Currently learning Python programming.
+- 🤖 Exploring Artificial Intelligence and Data Science.
+- 💡 Interested in solving problems through technology.
+- 🚀 Focused on building practical projects and improving my skills.
+
+Technical Skills
+
+Programming Languages
+
+- Python (Learning)
+
+Tools & Platforms
+
+- Git
+- GitHub
+- Visual Studio Code
+
+Areas of Interest
+
+- Artificial Intelligence
+- Data Science
+
+Currently Learning
+
+- Python Programming
+- Programming Fundamentals
+- AI Concepts
+- Data Science Fundamentals
+
+🎯 My Goals
+
+- Strengthen my programming fundamentals.
+- Develop practical Python projects.
+- Explore AI and Data science 
+- Contribute to open-source projects.
+- Grow as a technology professional.
+
+📂 Featured Projects
+
+Coming soon! I'm continuously working on improving my skills and building projects.
+
+🤝 Connect With Me
+
+- GitHub: "sayrafatma480" (https://github.com/sayrafatma480)
+- LinkedIn: https://www.linkedin.com/in/sayra-fatma-3a7985422
+
+---

@@ -1,4 +1,9 @@
-Hi, I'm Sayra Fatma 
+ <p aling="centre">
+   <img|
+     src=Sayra%20GitHub%20Banner.png"
+   width="100%" \>
+   <\p>
+     I'm Sayra Fatma 
 
 BCA Undergraduate | Aspiring Artificial Intelligence & Data Science 
 

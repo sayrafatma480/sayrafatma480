@@ -1,9 +1,4 @@
- <p aling="centre">
-   <img|
-     src=Sayra%20GitHub%20Banner.png"
-   width="100%" \>
-   
-     I'm Sayra Fatma 
+ I'm Sayra Fatma 
 
 BCA Undergraduate | Aspiring Artificial Intelligence & Data Science 
 

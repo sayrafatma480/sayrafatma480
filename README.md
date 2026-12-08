@@ -1,4 +1,4 @@
- I'm Sayra Fatma 
+Hi,I'm Sayra Fatma 
 
 BCA Undergraduate | Aspiring Artificial Intelligence & Data Science 
 
